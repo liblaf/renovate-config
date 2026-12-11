@@ -17,6 +17,7 @@
     "239320757+liblaf-mega-linter[bot]@users.noreply.github.com"
   ],
   "ignoreDeps": ["python", "pytorch", "pytorch3d"],
+  "ignorePresets": ["helpers:pinGitHubActionDigests"],
   "packageRules": [
     {
       "matchCategories": ["ci"],

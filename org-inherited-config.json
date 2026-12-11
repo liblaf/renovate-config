@@ -1,5 +1,5 @@
 // -*- mode: jsonc; -*-
-// ref: <https://docs.renovatebot.com/config-overview/#how-its-found>
+// ref: <https://docs.renovatebot.com/config-overview/#how-it-is-found>
 {
   "$schema": "https://docs.renovatebot.com/renovate-inherited-schema.json",
   "extends": [
@@ -33,5 +33,10 @@
       ]
     }
   ],
-  "platformAutomerge": false
+  "platformAutomerge": false,
+
+  // managers
+  "git-submodules": {
+    "enabled": true
+  }
 }

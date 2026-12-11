@@ -1,5 +1,5 @@
 {
   "json.schemaDownload.trustedDomains": {
-    "https://docs.renovatebot.com/renovate-inherited-schema.json": true
+    "https://docs.renovatebot.com": true
   }
 }

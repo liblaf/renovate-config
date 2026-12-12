@@ -9,14 +9,7 @@
     ":assignAndReview(liblaf)",
     ":automergeAll"
   ],
-  "gitIgnoredAuthors": [
-    "41898282+github-actions[bot]@users.noreply.github.com",
-    "66853113+pre-commit-ci[bot]@users.noreply.github.com",
-    "114827586+autofix-ci[bot]@users.noreply.github.com",
-    "184555210+liblaf[bot]@users.noreply.github.com",
-    "239320757+liblaf-mega-linter[bot]@users.noreply.github.com"
-  ],
-  "ignoreDeps": ["python", "pytorch", "pytorch3d"],
+  "gitIgnoredAuthors": ["*\\[bot\\]@users.noreply.github.com"],
   "ignorePresets": ["helpers:pinGitHubActionDigests"],
   "packageRules": [
     {
@@ -37,6 +30,9 @@
   "platformAutomerge": false,
 
   // managers
+  "copier": {
+    "enabled": false
+  },
   "git-submodules": {
     "enabled": true
   }
